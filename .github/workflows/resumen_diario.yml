@@ -1,0 +1,23 @@
+name: Resumen diario en X
+
+on:
+  schedule:
+    - cron: "30 20 * * 1-5"   # 17:30 hora de Argentina, lunes a viernes (UTC-3)
+  workflow_dispatch:           # permite correrlo a mano
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install tweepy matplotlib pytest
+      - run: pytest -q
+      - run: python resumen_diario.py
+        env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
