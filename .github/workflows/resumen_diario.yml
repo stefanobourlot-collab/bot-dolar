@@ -14,7 +14,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install tweepy matplotlib pytest
-      - run: pytest -q
+      - run: pytest -q || [ $? -eq 5 ]
       - run: python resumen_diario.py
         env:
           X_API_KEY: ${{ secrets.X_API_KEY }}
