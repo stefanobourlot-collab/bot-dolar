@@ -3,21 +3,21 @@
   "dolar_venta": 1600,
   "riesgo": 1070,
   "publicado": {
-    "oficial": 1650.0,
-    "blue": 1675.0,
-    "bolsa": 1674.4,
-    "contadoconliqui": 1755.2,
-    "cripto": 1745.88,
-    "riesgo": 911.0
+    "oficial": 1655.0,
+    "blue": 1670.0,
+    "bolsa": 1659.1,
+    "contadoconliqui": 1756.3,
+    "cripto": 1749.64,
+    "riesgo": 923.0
   },
-  "ultimo_tweet": "2026-12-10T03:46:15.121112-03:00",
+  "ultimo_tweet": "2026-12-10T20:58:14.603387-03:00",
   "cierre_anterior": {
-    "oficial": 1645.0,
-    "blue": 1660.0,
-    "bolsa": 1662.9,
-    "contadoconliqui": 1749.1,
-    "cripto": 1741.24,
-    "riesgo": 898.0
+    "oficial": 1655.0,
+    "blue": 1670.0,
+    "bolsa": 1659.1,
+    "contadoconliqui": 1756.3,
+    "cripto": 1749.64,
+    "riesgo": 923.0
   },
-  "resumen_fecha": "2026-12-08"
+  "resumen_fecha": "2026-12-10"
 }
