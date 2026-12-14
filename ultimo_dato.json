@@ -4,20 +4,20 @@
   "riesgo": 1070,
   "publicado": {
     "oficial": 1655.0,
-    "blue": 1680.0,
-    "bolsa": 1665.4,
-    "contadoconliqui": 1761.2,
-    "cripto": 1755.49,
-    "riesgo": 940.0
+    "blue": 1700.0,
+    "bolsa": 1672.0,
+    "contadoconliqui": 1764.0,
+    "cripto": 1757.13,
+    "riesgo": 971.0
   },
-  "ultimo_tweet": "2026-12-12T20:58:03.958235-03:00",
+  "ultimo_tweet": "2026-12-14T19:18:22.315008-03:00",
   "cierre_anterior": {
     "oficial": 1655.0,
-    "blue": 1680.0,
-    "bolsa": 1665.4,
-    "contadoconliqui": 1761.2,
-    "cripto": 1755.49,
-    "riesgo": 940.0
+    "blue": 1700.0,
+    "bolsa": 1672.0,
+    "contadoconliqui": 1764.0,
+    "cripto": 1757.13,
+    "riesgo": 971.0
   },
-  "resumen_fecha": "2026-12-12"
+  "resumen_fecha": "2026-12-14"
 }
