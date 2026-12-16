@@ -3,14 +3,14 @@
   "dolar_venta": 1600,
   "riesgo": 1070,
   "publicado": {
-    "oficial": 1650.0,
-    "blue": 1705.0,
-    "bolsa": 1672.6,
-    "contadoconliqui": 1759.9,
-    "cripto": 1758.19,
-    "riesgo": 947.0
+    "oficial": 1645.0,
+    "blue": 1695.0,
+    "bolsa": 1657.8,
+    "contadoconliqui": 1752.6,
+    "cripto": 1752.18,
+    "riesgo": 908.0
   },
-  "ultimo_tweet": "2026-12-16T04:58:08.791597-03:00",
+  "ultimo_tweet": "2026-12-16T15:50:50.955068-03:00",
   "cierre_anterior": {
     "oficial": 1655.0,
     "blue": 1700.0,
