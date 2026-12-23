@@ -7,17 +7,17 @@
     "blue": 1705.0,
     "bolsa": 1673.7,
     "contadoconliqui": 1757.6,
-    "cripto": 1755.56,
+    "cripto": 1756.51,
     "riesgo": 793.0
   },
-  "ultimo_tweet": "2026-12-22T18:52:05.430010-03:00",
+  "ultimo_tweet": "2026-12-22T23:07:22.038146-03:00",
   "cierre_anterior": {
     "oficial": 1655.0,
     "blue": 1705.0,
-    "bolsa": 1672.6,
-    "contadoconliqui": 1762.4,
-    "cripto": 1754.29,
-    "riesgo": 785.0
+    "bolsa": 1673.7,
+    "contadoconliqui": 1757.6,
+    "cripto": 1756.51,
+    "riesgo": 793.0
   },
-  "resumen_fecha": "2026-12-21"
+  "resumen_fecha": "2026-12-22"
 }
